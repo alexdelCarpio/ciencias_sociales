@@ -1,11 +1,4 @@
-* { 
-    box-sizing: border-box; 
-    margin: 0; 
-    padding: 0; 
-    font-family: Arial, sans-serif; 
-}
-
-.nav-facultad .con-sombra { 
+.nav-facultad.con-sombra { 
     box-shadow: 0 4px 12px rgba(15, 23, 42, 0.3); 
 }
 body { 
@@ -113,11 +106,14 @@ h1, h2, .navbar-brand {
     background-color: #0F172A;
 }
 
-a:focus-visible, button:focus-visible {
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
     outline: 3px solid #F59E0B;
     outline-offset: 2px;
-    outline: 3px solid #F59E0B;
-    outline-offset: 2px;
+
 }
 
 #input-buscador:focus {
